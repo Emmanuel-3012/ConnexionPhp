@@ -10,9 +10,9 @@
 
     try {
         $conn = mysqli_connect($db_server, 
-                          $db_user, 
-                          $db_pass, 
-                          $db_name);
+                               $db_user, 
+                               $db_pass, 
+                               $db_name);
     } catch (mysqli_sql_exception) {
         echo "Vous ne pouvez pas vous connecter <br>";
     }
